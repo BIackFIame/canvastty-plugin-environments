@@ -1,6 +1,8 @@
 # CanvasTTY Environments
 
-> **Нужно ядро CanvasTTY с plugin API v2** (сервисы плагинов, участие в запуске, окружения сессий, решающие хуки, инструменты плагинов и действия на карточках, объявление `keeps` у окружений). В CanvasTTY 1.7.0 и раньше этих точек расширения нет, поэтому установка там не пройдёт проверку манифеста.
+**Установка в [CanvasTTY 2.0.0](https://github.com/howdeploy/CanvasTTY/releases/tag/v2.0.0)** · Плагин 0.1.1 · API v2
+
+В разделе **Настройки → Плагины** вставьте `https://github.com/BIackFIame/canvastty-plugin-environments`. Проверьте разрешения перед установкой. Для запуска сервиса отдельно подтвердите доверие к нативному коду в настройках агентов.
 
 Плагин CanvasTTY (manifest apiVersion 2): решает, **где работает окно** (worktree, сервер, контейнер), и забирает работу домой.
 [English](README.md).
@@ -64,3 +66,9 @@ npm test
 ```
 
 После правки исходников или README выполните `npm install`, затем `npm run build` и повторите `npm test`. Сборка обновляет размеры файлов и SHA-256 в [манифесте](canvastty.plugin.json).
+
+Для проверки с кодом релиза укажите путь к локальной копии CanvasTTY на теге `v2.0.0`.
+
+```sh
+CANVASTTY_REPO=/path/to/CanvasTTY npm test
+```

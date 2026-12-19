@@ -2,7 +2,7 @@
   "apiVersion": 2,
   "id": "canvastty-environments",
   "name": "CanvasTTY Environments",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Where a card runs: its own git worktree, a server over ssh, or a Docker/Podman container here or on a server; Collect changes brings the work home, and capsule checks run a saved check on a snapshot of it.",
   "description.ru": "Где работает окно: в своём git worktree, на сервере по ssh или в контейнере Docker/Podman здесь или на сервере; «Collect changes» забирает работу домой, а проверки в капсуле запускают сохранённую проверку на снимке работы.",
   "author": "CanvasTTY contributors",
@@ -12,13 +12,13 @@
   "coreFiles": [
     {
       "path": "README.md",
-      "bytes": 7642,
-      "sha256": "1122d2d3c4823cd31e5fff43eb69ad72c8bf8275c5ffd071dd2bff3ece0dbf3d"
+      "bytes": 7857,
+      "sha256": "700e58348dd2d8902a438ae5fe07c74e3bef6ee747c4cfe6394cc1418063b4a8"
     },
     {
       "path": "README.ru.md",
-      "bytes": 11571,
-      "sha256": "b32352c8ef494d152e96e84ebd4acb2da77b92fe166d3914b1ff16ddeda5b866"
+      "bytes": 11780,
+      "sha256": "d90bc5d452d7637dd4489bdd686c9c64ff0844696e4bad3bae8ea44f59255af6"
     },
     {
       "path": "settings/hosts.html",
@@ -391,5 +391,8 @@
       }
     }
   ],
-  "settingsContribution": "settings"
+  "settingsContribution": "settings",
+  "platforms": [
+    "canvastty"
+  ]
 }
