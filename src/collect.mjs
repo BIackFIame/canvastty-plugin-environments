@@ -160,7 +160,8 @@ export function git(cwd, args, { input, timeoutMs = 30_000 } = {}) {
   return new Promise((resolve, reject) => {
     const child = execFile("git", command, { env: cleanEnvironment(), timeout: Math.max(1, timeoutMs), maxBuffer: 16 * 1024 * 1024, encoding: "utf8" },
       (error, stdout) => (error ? reject(error) : resolve(stdout)));
-    child.stdin?.end(input ?? "");
+    child.stdin?.on("error", reject);
+    child.stdin?.end(input);
   });
 }
 

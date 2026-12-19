@@ -804,7 +804,8 @@ function git(cwd, args, { input, timeoutMs = 3e4 } = {}) {
       { env: cleanEnvironment(), timeout: Math.max(1, timeoutMs), maxBuffer: 16 * 1024 * 1024, encoding: "utf8" },
       (error, stdout) => error ? reject(error) : resolve4(stdout)
     );
-    child.stdin?.end(input ?? "");
+    child.stdin?.on("error", reject);
+    child.stdin?.end(input);
   });
 }
 function collectionBranchName(sessionId, title) {
